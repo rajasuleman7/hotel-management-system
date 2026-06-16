@@ -1,0 +1,24 @@
+# Compiled output
+*.class
+out/
+build/
+
+# IDE files
+.idea/
+*.iml
+.vscode/
+misc.xml
+modules.xml
+workspace.xml
+*.xml
+
+# Database — exclude any populated database files
+*.db
+*.sqlite
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
